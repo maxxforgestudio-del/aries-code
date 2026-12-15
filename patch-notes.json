@@ -1,0 +1,168 @@
+{
+	"updated": "2026-12-14",
+	"schedule": "New patch notes come with each update.",
+	"knownIssues": [
+		"Updates install in place on Mac only for now. On Windows and Linux, Aries Code opens the download page instead.",
+		"The terminal stays solid when a wallpaper is on.",
+		"Screen recording is Mac only, and music controls are Mac and Linux only for now.",
+		"Simulators need Xcode or Android Studio."
+	],
+	"entries": [
+		{
+			"version": "0.4.0",
+			"date": "2026-12-14",
+			"title": "Straight from Aries Studio",
+			"items": [
+				{
+					"type": "new",
+					"text": "Announcements: Aries Studio can let you know about news and problems, as a small pop-up and on Home."
+				},
+				{
+					"type": "new",
+					"text": "Required updates: important fixes install by themselves. Your files are saved first, and you can ask for ten more minutes."
+				},
+				{
+					"type": "security",
+					"text": "Projects you open can no longer change where Aries Code gets its updates from."
+				},
+				{
+					"type": "security",
+					"text": "Every update is also checked for damage before it replaces the app."
+				}
+			]
+		},
+		{
+			"version": "0.3.0",
+			"date": "2026-12-14",
+			"title": "Your code workspace",
+			"items": [
+				{
+					"type": "new",
+					"text": "Welcome to Aries Code: a new opening animation every time you start. Click or press any key to skip it."
+				},
+				{
+					"type": "new",
+					"text": "The dock: every tool in one row at the bottom of the window."
+				},
+				{
+					"type": "new",
+					"text": "Home: your projects sorted into games, websites, Python and more, with starters for new ones."
+				},
+				{
+					"type": "new",
+					"text": "Switch projects with Command Option P and open files with Command Option O. Pin the ones you use most or make your own groups."
+				},
+				{
+					"type": "new",
+					"text": "Preview your site as a phone, tablet, laptop or desktop, or all at once. It refreshes when you save."
+				},
+				{
+					"type": "new",
+					"text": "Open your site in an iPhone, iPad or Android simulator, if you have one installed."
+				},
+				{
+					"type": "new",
+					"text": "Notes that save as you type, for one project or all of them."
+				},
+				{
+					"type": "new",
+					"text": "Mini backups while you work. Bring back one file, or everything into a new folder."
+				},
+				{
+					"type": "new",
+					"text": "Storage: see what Aries Code uses, free up space, and get a warning before it gets too big."
+				},
+				{
+					"type": "new",
+					"text": "Focus modes: Sprint, Deep Focus, Build and See, and Present."
+				},
+				{
+					"type": "new",
+					"text": "Screen recording, with or without your microphone, on Mac."
+				},
+				{
+					"type": "new",
+					"text": "Music controls for Spotify, Apple Music and other players."
+				},
+				{
+					"type": "new",
+					"text": "Unity: open your project in the right version, open scripts from Unity here, and see Unity's errors in Problems."
+				},
+				{
+					"type": "new",
+					"text": "Save to GitHub in one step. Aries Code warns you before passwords or keys go along."
+				},
+				{
+					"type": "new",
+					"text": "Share a project live, free, with Open Collaboration Tools."
+				},
+				{
+					"type": "new",
+					"text": "Plan and Build modes for the AI agents you already use. Building starts with a backup."
+				}
+			]
+		},
+		{
+			"version": "0.2.0",
+			"date": "2026-12-14",
+			"title": "Make it yours",
+			"items": [
+				{
+					"type": "new",
+					"text": "Wallpapers behind your code: six built-in ones, or any picture you like. Run \"Aries: Choose Wallpaper\"."
+				},
+				{
+					"type": "new",
+					"text": "Glass panels you can make more or less see-through, with a frosted blur."
+				},
+				{
+					"type": "new",
+					"text": "Accent colors for buttons, tabs and highlights, including your own. Run \"Aries: Choose Accent Color\"."
+				},
+				{
+					"type": "new",
+					"text": "Five more themes: Aries Midnight, Nebula, Aurora, Ember and Light."
+				},
+				{
+					"type": "new",
+					"text": "An Aries section at the top of Settings, with corner roundness, panel spacing, interface font and more."
+				},
+				{
+					"type": "new",
+					"text": "Updates: Aries Code checks for new versions, checks each download, and updates itself on Mac."
+				},
+				{
+					"type": "improved",
+					"text": "A new, cleaner intro animation that plays over the window as Aries Code opens."
+				},
+				{
+					"type": "improved",
+					"text": "The Aries look: floating panels, a rounded dock, pill tabs and a floating Command Palette."
+				},
+				{
+					"type": "improved",
+					"text": "Aries Code's name now appears everywhere the old editor's name used to."
+				}
+			]
+		},
+		{
+			"version": "0.1.0",
+			"date": "2026-12-14",
+			"title": "First build",
+			"items": [
+				{
+					"type": "new",
+					"text": "Aries Code's name, icon and Aries Dark theme."
+				},
+				{
+					"type": "new",
+					"text": "Extensions install from Open VSX."
+				},
+				{
+					"type": "new",
+					"text": "No built-in AI: connect the AI you choose through MCP servers."
+				}
+			]
+		}
+	]
+}
