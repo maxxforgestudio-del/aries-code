@@ -1,13 +1,125 @@
 {
-	"updated": "2026-12-14",
+	"updated": "2026-12-15",
 	"schedule": "New patch notes come with each update.",
 	"knownIssues": [
+		"This is a beta for Macs with Apple silicon. Until we finish signing up with Apple, your Mac will say it can't check the app the first time you open it.",
 		"Updates install in place on Mac only for now. On Windows and Linux, Aries Code opens the download page instead.",
 		"The terminal stays solid when a wallpaper is on.",
-		"Screen recording is Mac only, and music controls are Mac and Linux only for now.",
-		"Simulators need Xcode or Android Studio."
+		"Screen recording is Mac only. Controlling music apps works on Mac and Linux; music files, YouTube Music and SoundCloud work everywhere.",
+		"Simulators need Xcode or Android Studio.",
+		"Spotify and Apple Music play in their own apps, not in the side browser. Music files in M4A format can't be played yet.",
+		"Full projects, notes and backups are only on your computer, not online. Copy your Aries folder somewhere safe too."
 	],
 	"entries": [
+		{
+			"version": "0.9.0",
+			"date": "2026-12-15",
+			"title": "1.0 Beta",
+			"items": [
+				{
+					"type": "new",
+					"text": "Our own look from edge to edge: over 170 new icons, a colored mark for each kind of file, tabs in the middle, a clear window top and a quieter bottom bar."
+				},
+				{
+					"type": "new",
+					"text": "Learn to code: 132 lessons in websites, apps and games. They are a free download inside the app: open Learn and press Download."
+				},
+				{
+					"type": "new",
+					"text": "Videos that wait for you: they stop, ask a question, and go on when you have the right answer."
+				},
+				{
+					"type": "new",
+					"text": "A certificate for every section you finish, and a summary after each lesson, week and month. Your Account page shows your progress."
+				},
+				{
+					"type": "new",
+					"text": "Liquid glass: the dock, the finder and other floating panels are clear and bend the light at their edges."
+				},
+				{
+					"type": "new",
+					"text": "Aries Dynamic Island: if it is on your Mac, you can connect it and see your lesson and focus time in the notch."
+				},
+				{
+					"type": "new",
+					"text": "Go to a File or Command: the compass in the dock finds any file or command by name."
+				},
+				{
+					"type": "new",
+					"text": "Your Aries folder: a folder called Aries Code in your home folder keeps your projects, backups, notes, lessons and settings. It stays if you delete the app, and Aries Code finds it when you come back."
+				},
+				{
+					"type": "new",
+					"text": "Maxx Forge accounts, for ages 13 and up. Setup now makes one with you. After that, the app opens without internet."
+				},
+				{
+					"type": "new",
+					"text": "Bring in an Aries folder from another computer, or bring back a project you deleted from its backup. Both are on your Account page."
+				},
+				{
+					"type": "new",
+					"text": "Drop your own photo on the wallpaper step during setup."
+				},
+				{
+					"type": "changed",
+					"text": "New projects go in your Aries folder unless you pick another place."
+				}
+			]
+		},
+		{
+			"version": "0.6.0",
+			"date": "2026-12-15",
+			"title": "Make your first game",
+			"items": [
+				{
+					"type": "new",
+					"text": "Make your first game: build Star Catcher in HTML, CSS and JavaScript, or Meteor Dodge in Python. Click pieces into your code, drag a slider to change a number, and play it the whole way."
+				},
+				{
+					"type": "new",
+					"text": "Split Screen: pick a layout from the dock, drag the handle between panes and it snaps into halves or thirds. Drag it to the edge to put a pane away."
+				},
+				{
+					"type": "new",
+					"text": "A new music player: connect Spotify, Apple Music or a folder of your own songs, open YouTube Music and SoundCloud beside your code, and save links to your favorite playlists."
+				},
+				{
+					"type": "new",
+					"text": "Cover art, a song bar you can drag, volume, shuffle, repeat and search in Music."
+				},
+				{
+					"type": "improved",
+					"text": "Aries Code is dark everywhere now, including menus and the websites in its browser."
+				}
+			]
+		},
+		{
+			"version": "0.5.0",
+			"date": "2026-12-14",
+			"title": "Learn to code",
+			"items": [
+				{
+					"type": "new",
+					"text": "A welcome screen for new people: pick your look, meet your tools and choose where to start. To see it again, run Aries: Show Welcome."
+				},
+				{
+					"type": "new",
+					"text": "Learn: build a web page, a star clicking game and a Python guessing game. You write the code, and Aries Code checks it and gives tips."
+				},
+				{
+					"type": "new",
+					"text": "A guide to what HTML tags are for, with examples you can change."
+				},
+				{
+					"type": "new",
+					"text": "A browser beside your code, with YouTube one click away."
+				},
+				{
+					"type": "new",
+					"text": "Home can greet you by name."
+				}
+			]
+		},
 		{
 			"version": "0.4.0",
 			"date": "2026-12-14",
