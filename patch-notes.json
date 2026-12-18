@@ -12,6 +12,33 @@
 	],
 	"entries": [
 		{
+			"version": "0.9.1",
+			"date": "2026-12-15",
+			"title": "Clearer lessons and better music",
+			"items": [
+				{
+					"type": "improved",
+					"text": "Lessons: what you have to do is now the biggest thing on the page, right under the text, with its own color. It lights up when a new task starts."
+				},
+				{
+					"type": "fixed",
+					"text": "Watch on YouTube opens a real video for each starter project, not a search."
+				},
+				{
+					"type": "new",
+					"text": "Music: on a Mac, whatever you are playing shows in the dock, with pause and next. It works with any music app or site, with nothing to set up."
+				},
+				{
+					"type": "new",
+					"text": "Aries Dynamic Island: more in the notch. Builds, screen recordings, running programs, saves to GitHub, backups, and when it is your turn in a lesson."
+				},
+				{
+					"type": "fixed",
+					"text": "A wallpaper photo dragged in from Photos stays. Before, it could disappear after a while."
+				}
+			]
+		},
+		{
 			"version": "0.9.0",
 			"date": "2026-12-15",
 			"title": "1.0 Beta",
