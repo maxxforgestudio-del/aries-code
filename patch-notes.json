@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-15",
+	"updated": "2026-12-18",
 	"schedule": "New patch notes come with each update.",
 	"knownIssues": [
 		"This is a beta for Macs with Apple silicon. Until we finish signing up with Apple, your Mac will say it can't check the app the first time you open it.",
@@ -11,6 +11,49 @@
 		"Full projects, notes and backups are only on your computer, not online. Copy your Aries folder somewhere safe too."
 	],
 	"entries": [
+		{
+			"version": "0.9.2",
+			"date": "2026-12-18",
+			"title": "Fully Aries",
+			"items": [
+				{
+					"type": "improved",
+					"text": "Aries Code is now fully its own. Other companies' names, logos and sign-ins are gone from the app, Settings and the command list."
+				},
+				{
+					"type": "new",
+					"text": "Lessons are signed by Maxx Forge and checked before they install. If an install goes wrong, your old lessons come back."
+				},
+				{
+					"type": "new",
+					"text": "Python in lessons runs in a safe space: it can't use the internet, start other programs or change files outside its own folder."
+				},
+				{
+					"type": "improved",
+					"text": "Folders you open can't run tasks by themselves."
+				},
+				{
+					"type": "improved",
+					"text": "Lesson videos play in YouTube's own player, and a lesson can get a new video if one is taken down."
+				},
+				{
+					"type": "improved",
+					"text": "Certificates now say Certificate of Completion."
+				},
+				{
+					"type": "new",
+					"text": "A new update screen. Before anything downloads, Aries Code saves your files and backs up your project, then shows the download with time left, what it is doing, and tips."
+				},
+				{
+					"type": "new",
+					"text": "Aries Studio can mark old versions as no longer supported. You'll see a red marker at the bottom and a message once a day, with Update Now."
+				},
+				{
+					"type": "improved",
+					"text": "Required updates say why they are needed, for example a security fix."
+				}
+			]
+		},
 		{
 			"version": "0.9.1",
 			"date": "2026-12-15",
