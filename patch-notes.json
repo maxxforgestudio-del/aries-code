@@ -12,6 +12,41 @@
 	],
 	"entries": [
 		{
+			"version": "0.9.3",
+			"date": "2026-12-27",
+			"title": "The AI, built in",
+			"items": [
+				{
+					"type": "new",
+					"text": "Aries Code has its own AI now, and it runs on your Mac. Nothing you type is sent anywhere. You don't need any other app."
+				},
+				{
+					"type": "new",
+					"text": "The first time you ask for help, Aries Code suggests a size for your Mac, shows how big the download is, and downloads it once. A stopped download carries on where it stopped."
+				},
+				{
+					"type": "new",
+					"text": "AI Storage: see every AI size, how much space is free, and download, switch or delete one."
+				},
+				{
+					"type": "new",
+					"text": "Have Aries AI Ultra? You can use it instead, so the AI is only downloaded once."
+				},
+				{
+					"type": "improved",
+					"text": "In Chat, a file change shows Before and After before you allow it, and you can Undo it."
+				},
+				{
+					"type": "new",
+					"text": "Chat can look things up on Wikipedia or MDN. It asks you every time, and only the search words are sent."
+				},
+				{
+					"type": "improved",
+					"text": "The AI follows the same safety rules as Aries AI Ultra, made for ages 13 and up."
+				}
+			]
+		},
+		{
 			"version": "0.9.2",
 			"date": "2026-12-18",
 			"title": "Fully Aries",
