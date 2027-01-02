@@ -12,6 +12,57 @@
 	],
 	"entries": [
 		{
+			"version": "0.9.4",
+			"date": "2027-01-01",
+			"title": "One account, AI apps and album covers",
+			"items": [
+				{
+					"type": "new",
+					"text": "AI apps can use Aries Code. Turn it on with Let an AI App Use Aries Code, then connect Aries AI Ultra, a coding assistant or any app that speaks MCP. An AI can look at your open project, and Aries Code asks you before it changes a file, runs a command or opens another project."
+				},
+				{
+					"type": "new",
+					"text": "Music shows the album cover: for Spotify, Apple Music, websites and your own music files. The cover also shows in the dock next to the song."
+				},
+				{
+					"type": "new",
+					"text": "Right-click Aries Code in the Dock to open your recent projects and files."
+				},
+				{
+					"type": "new",
+					"text": "Explain This Problem with Local AI: click the light bulb on a red or yellow line to hear what the problem means."
+				},
+				{
+					"type": "new",
+					"text": "Explain This File with Local AI: right-click in a file for a short tour of what it does."
+				},
+				{
+					"type": "new",
+					"text": "Sign in with a passkey. Aries Code opens maxxforgestudio.com, you use your passkey there, and Aries Code carries on by itself."
+				},
+				{
+					"type": "new",
+					"text": "A new account is confirmed with a 6-digit code from your email, once. After that you sign in with your passkey or password."
+				},
+				{
+					"type": "new",
+					"text": "Manage my account: change your password, email, picture or passkeys on your account page. Your picture shows on the Account page."
+				},
+				{
+					"type": "improved",
+					"text": "Forgot your password? The sign-in screen takes you to the website to reset it."
+				},
+				{
+					"type": "improved",
+					"text": "Aries Code checks your Maxx Forge license, and tells you how to fix it if it needs attention."
+				},
+				{
+					"type": "improved",
+					"text": "Signing out everywhere on the website signs Aries Code out too."
+				}
+			]
+		},
+		{
 			"version": "0.9.3",
 			"date": "2026-12-27",
 			"title": "The AI, built in",
